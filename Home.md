@@ -20,4 +20,9 @@ Welcome to the QRHunter wiki!
 
   [User Stories](https://github.com/CMPUT301W22T12/QRHunter/projects/1)
 
+  [First Draft Storyboard](https://www.figma.com/file/NhcrogXiu94yLgKgFITNri/QRHunter-story-board?node-id=0%3A1)
+
+  ![basicStoryboard](https://user-images.githubusercontent.com/55635650/153915126-655b1d5a-7ccb-4e59-a272-48abfe9f7427.png)
+
+
 ## Misc

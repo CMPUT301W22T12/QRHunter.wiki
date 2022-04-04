@@ -27,8 +27,11 @@ Welcome to the QRHunter wiki!
   ### Part 3
   #### TA Feedback
   Improvements:
-    - Make sure all the features are merged (especially the map).\n
-    - Implement more test cases.\n
+
+    - Make sure all the features are merged (especially the map).
+
+    - Implement more test cases.
+
     - Upload JavaDoc and add comments to your code.
 
   ### Part 4

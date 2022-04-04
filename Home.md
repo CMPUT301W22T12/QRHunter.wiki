@@ -25,11 +25,11 @@ Welcome to the QRHunter wiki!
   ![basicStoryboard](https://user-images.githubusercontent.com/55635650/153915126-655b1d5a-7ccb-4e59-a272-48abfe9f7427.png)
 
   ### Part 3
-  #### TA FEEDBACK
+  #### TA Feedback
   Improvements:
-    Make sure all the features are merged (especially the map).
-    Implement more test cases.
-    Upload JavaDoc and add comments to your code.
+    - Make sure all the features are merged (especially the map).\n
+    - Implement more test cases.\n
+    - Upload JavaDoc and add comments to your code.
 
   ### Part 4
   ![UML](https://user-images.githubusercontent.com/55635650/161464042-51483296-0afb-4e52-93fd-8487594ff056.png)

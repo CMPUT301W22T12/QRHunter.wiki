@@ -30,3 +30,5 @@ Welcome to the QRHunter wiki!
   
 
 ## Misc
+   [Sprint Report](https://github.com/CMPUT301W22T12/QRHunter/files/8413662/Sprint_report.docx)
+

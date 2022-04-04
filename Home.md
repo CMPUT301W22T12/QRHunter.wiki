@@ -37,8 +37,13 @@ Welcome to the QRHunter wiki!
   ### Part 4
   ![UML](https://user-images.githubusercontent.com/55635650/161464042-51483296-0afb-4e52-93fd-8487594ff056.png)
 
-#### TA Feedback
-  
+  #### TA Feedback
+
+    - Complete the following major features: QR History, Leaderboards, User Search.
+
+    - Implement test cases!
+
+    - Prepare for Presentations.
 
 ## Misc
    ### Sprint Planning and Reviews

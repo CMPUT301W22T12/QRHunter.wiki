@@ -24,5 +24,9 @@ Welcome to the QRHunter wiki!
 
   ![basicStoryboard](https://user-images.githubusercontent.com/55635650/153915126-655b1d5a-7ccb-4e59-a272-48abfe9f7427.png)
 
+  ### Part 4
+  ![UML](https://user-images.githubusercontent.com/55635650/161464042-51483296-0afb-4e52-93fd-8487594ff056.png)
+
+  
 
 ## Misc

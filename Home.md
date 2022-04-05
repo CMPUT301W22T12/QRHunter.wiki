@@ -35,7 +35,15 @@ Welcome to the QRHunter wiki!
     - Upload JavaDoc and add comments to your code.
 
   ### Part 4
+  #### UML
+
   ![UML](https://user-images.githubusercontent.com/55635650/161464042-51483296-0afb-4e52-93fd-8487594ff056.png)
+  #### Storyboard
+
+[Storyboard PDF](https://github.com/CMPUT301W22T12/QRHunter/files/8421783/Storyboard.pdf)
+
+
+
   ![Updated Storyboard](https://user-images.githubusercontent.com/55635650/161847323-65cc2402-314d-4483-9e53-d94dff41ec7e.png)
 
 

@@ -37,7 +37,9 @@ Welcome to the QRHunter wiki!
   ### Part 4
   #### UML
 
-  ![UML](https://user-images.githubusercontent.com/55635650/161464042-51483296-0afb-4e52-93fd-8487594ff056.png)
+![UML](https://user-images.githubusercontent.com/55635650/161855346-5e68c472-cc55-4441-9e13-e92257a8fad4.png)
+
+
   #### Storyboard
 
 [Storyboard PDF](https://github.com/CMPUT301W22T12/QRHunter/files/8421783/Storyboard.pdf)

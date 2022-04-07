@@ -94,7 +94,6 @@ Jaden: Scoring system
 Tiansheng: Map system, Sprint reports
 Rufiyat: User profiles
 Kashish: Login and create account.
-
 Participant: Jadon Latta, Jaden Huang, Tiansheng Zhang, Md Rufiyat Mahdi, Kashish Aggarwal
 
 - 03/07/2022
